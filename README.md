@@ -50,3 +50,6 @@ Created a Tableau dashboard to visualize the analysis and present insights.
 ## Project Status
 Completed
 
+## Tableau Dashboard Preview
+
+![Bank Churn Dashboard](Bank-Churn-Dashboard.png)
